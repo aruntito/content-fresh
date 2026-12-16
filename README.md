@@ -2,7 +2,7 @@
 
 Create content across platforms without repeating the same angle, phrase or format. Use when planning posts, articles or videos, when a queue sounds repetitive, or when every post says the same thing in different words. Covers Audit the queue first.** Read scheduled and recent posts together.; Rotate fields; Rotate formats; One angle per piece.** If a draft repeats a recent angle, change. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
+Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
 ## Install
 
@@ -10,9 +10,7 @@ Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com
 npx skills add aruntito/content-fresh
 ```
 
-Or install the full kit: `npx skills add aruntito/skills --all`
-
-Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+Full kit: `npx skills add aruntito/skills --all`. Each AI installs through its own route, see [PORTABILITY.md](PORTABILITY.md).
 
 ## The skill, explained
 
@@ -51,7 +49,7 @@ Use content-fresh when planning posts, articles or videos, when a queue sounds r
 
 **Who:** Anyone doing this work with an AI agent, especially when planning posts, articles or videos, when a queue sounds repetitive, or when every post says the same thing in different words, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: **Audit the queue first.** Read scheduled and recent posts together. Count repeated phrases, themes and formats before writing anything new. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: **Audit the queue first.** Read scheduled and recent posts together. Count repeated phrases, themes and formats before writing anything new. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when planning posts, articles or videos, when a queue sounds repetitive, or when every post says the same thing in different words. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -72,22 +70,22 @@ Read it top to bottom. Each box in content fresh must leave evidence the next bo
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are planning posts, articles or videos, when a queue sounds repetitive, or when every post says the same thing in different words. A careful run:
 
-1. **Audit the queue first.** Read scheduled and recent posts together. Count repeated phrases, themes and formats before writing anything new.
-2. **Rotate fields:** product, design, brand, marketing, pricing, support, distribution, technology, founder decisions. Your full professional range, not one lane.
-3. **Rotate formats:** observation, question, framework, lesson, contrarian take, checklist, story, teardown. No two consecutive posts in the same format.
-4. **One angle per piece.** If a draft repeats a recent angle, change the angle or kill the draft. Rewording is not variety.
-5. **Platform-unique:** each platform gets its own version written for its audience and format. Mirrored text is a repeat with extra steps.
-6. **Write from real material:** actual decisions, numbers you can prove, mistakes you made. Invented milestones repeat fastest because there is nothing specific in them.
+1. **Audit the queue first.** Read scheduled and recent posts together. Count repeated phrases, themes and formats before writing anything new.. Evidence noted before moving on.
+2. **Rotate fields:** product, design, brand, marketing, pricing, support, distribution, technology, founder decisions. Your full professional range, not one lane.. Evidence noted before moving on.
+3. **Rotate formats:** observation, question, framework, lesson, contrarian take, checklist, story, teardown. No two consecutive posts in the same format.. Evidence noted before moving on.
+4. **One angle per piece.** If a draft repeats a recent angle, change the angle or kill the draft. Rewording is not variety.. Evidence noted before moving on.
+5. **Platform-unique:** each platform gets its own version written for its audience and format. Mirrored text is a repeat with extra steps.. Evidence noted before moving on.
+6. **Write from real material:** actual decisions, numbers you can prove, mistakes you made. Invented milestones repeat fastest because there is nothing specific in them.. Evidence noted before moving on.
 
-The output is the content fresh result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the content-fresh result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Check the queue, not your memory of the queue. Repetition hides in scheduled posts.
-- A theme may return after real distance and with a new fact. Same theme, same fact, new wording is still a repeat.
-- Teach the reflex in one line: audit, rotate field and format, one new angle each.
+- Ignoring this rule: check the queue, not your memory of the queue. Repetition hides in scheduled posts.
+- Ignoring this rule: a theme may return after real distance and with a new fact. Same theme, same fact, new wording is still a repeat.
+- Ignoring this rule: teach the reflex in one line: audit, rotate field and format, one new angle each.
 
 ## Finish checklist
 
@@ -105,13 +103,13 @@ The output is the content fresh result plus its evidence trail: checked, changed
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 604 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 603 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for content fresh: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -136,9 +134,9 @@ You get at the end: the content fresh work finished, proof it was checked live, 
 
 ## Common mistakes
 
-- Check the queue, not your memory of the queue. Repetition hides in scheduled posts.
-- A theme may return after real distance and with a new fact. Same theme, same fact, new wording is still a repeat.
-- Teach the reflex in one line: audit, rotate field and format, one new angle each.
+- Rushing past step 1 (**Audit the queue first.** Read scheduled and recent posts together. Count repeated phrases, themes and formats before writing anything new.) because the output already looks finished.
+- Rushing past step 2 (**Rotate fields:** product, design, brand, marketing, pricing, support, distribution, technology, founder decisions. Your full professional range, not one lane.) because the output already looks finished.
+- Rushing past step 3 (**Rotate formats:** observation, question, framework, lesson, contrarian take, checklist, story, teardown. No two consecutive posts in the same format.) because the output already looks finished.
 
 ## If it goes wrong
 
@@ -156,10 +154,6 @@ Stop before the damage spreads. For content-fresh, first protect what cannot be 
 
 Pair content-fresh with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
-## Complete kit
-
-This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
-
 ## License
 
-MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
+MIT. By Arun Dharavath, Founder and CEO of TITORA.
